@@ -1,20 +1,20 @@
 {
-  "name": "econml",
-  "package": "econml",
-  "version": "1.0.0",
-  "title": "مكتبة econml — مكتبة econml للغة APL للغة APL",
-  "description": "مكتبة econml للغة APL. كلمات عربية للغة APL تلف حزمة econml.",
-  "entry": "econml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "econml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "econml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-econml"
+ "name": "econml",
+ "package": "econml",
+ "version": "1.0.0",
+ "title": "مكتبة econml للغة APL",
+ "description": "مكتبة econml للغة APL. كلمات عربية للغة APL تلف حزمة econml.",
+ "entry": "econml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "econml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "econml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-econml"
 }
