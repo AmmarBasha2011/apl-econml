@@ -3,7 +3,7 @@
  "package": "econml",
  "version": "1.0.0",
  "title": "مكتبة econml للغة APL",
- "description": "مكتبة econml للغة APL. كلمات عربية للغة APL تلف حزمة econml.",
+ "description": "تقدير آثار المعالجة الشرطية بأسماء عربية: تحويل بيانات اللوحات وتوليدها.",
  "entry": "econml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
